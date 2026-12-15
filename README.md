@@ -1,11 +1,11 @@
 # E2E UI Automation Framework
 
-A **production-ready web automation framework** built with **Selenium 4.9**, **TestNG**, and **Java 17**. Implements Page Object Model (POM) design pattern with enterprise-grade reporting, retry mechanisms, and multi-browser support.
+A **production-ready web automation framework** built with **Selenium 4.34**, **TestNG**, and **Java 17**. Implements Page Object Model (POM) design pattern with enterprise-grade reporting, retry mechanisms, and multi-browser support.
 
 ## Features
 
 ✅ **Web Automation**
-- Selenium WebDriver 4.9.0 with modern locator strategies
+- Selenium WebDriver 4.34.0 with modern locator strategies
 - Cross-browser support (Chrome, Firefox, Edge, Safari)
 - ThreadLocal WebDriver for parallel test execution
 - Support for local and remote (Grid/Selenoid) execution
@@ -70,7 +70,7 @@ mvn clean install
 ```
 
 This will download all required dependencies:
-- Selenium WebDriver 4.9.0
+- Selenium WebDriver 4.34.0
 - TestNG 7.8.0
 - ExtentReports 5.0.8
 - Allure Framework 2.22.2
@@ -502,7 +502,7 @@ element.click();
 ### Chrome Driver Version Mismatch
 
 ```bash
-# Selenium 4.9 manages drivers automatically via WebDriverManager
+# Selenium 4.34 manages drivers automatically via Selenium Manager
 # No manual driver download needed
 ```
 
@@ -618,5 +618,5 @@ For issues, questions, or suggestions:
 
 ---
 
-**Last Updated:** May 2026  
+**Last Updated:** December 2026  
 **Framework Version:** 1.0-SNAPSHOT
