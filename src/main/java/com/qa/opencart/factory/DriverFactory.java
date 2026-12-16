@@ -133,8 +133,8 @@ public class DriverFactory {
           mvm clean install -> Here we don't specify the environment
          */
 
-        //C:\Users\RobinM\OneDrive\Escritorio\IntelliJProjets\Jan2023POMSeries>mvm clean install -Denv="qa"
-        //C:\Users\RobinM\OneDrive\Escritorio\IntelliJProjets\Jan2023POMSeries>mvm clean install
+        //mvn clean install -Denv="qa"
+        //mvn clean install
 
         properties = new Properties();
         FileInputStream fileInputStream = null;
