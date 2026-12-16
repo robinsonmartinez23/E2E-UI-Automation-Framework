@@ -38,7 +38,7 @@ pipeline
         stage('Regression Automation Test') {
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
-                    git 'https://github.com/robinsonmartinez23/Jan2023POMSeries.git'
+                    git branch: 'main', url: 'https://github.com/robinsonmartinez23/E2E-UI-Automation-Framework.git'
                     bat "mvn clean test -Dsurefire.suiteXmlFiles=src/main/resources/testrunners/testng_regression.xml"
                 }
             }
@@ -81,7 +81,7 @@ pipeline
         stage('Sanity Automation Test') {
             steps {
                 catchError(buildResult: 'SUCCESS', stageResult: 'FAILURE') {
-                    git 'https://github.com/robinsonmartinez23/Jan2023POMSeries.git'
+                    git branch: 'main', url: 'https://github.com/robinsonmartinez23/E2E-UI-Automation-Framework.git'
                     bat "mvn clean test -Dsurefire.suiteXmlFiles=src/main/resources/testrunners/testng_sanity.xml"
                     
                 }
