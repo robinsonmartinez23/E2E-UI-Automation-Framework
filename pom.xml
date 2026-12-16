@@ -107,8 +107,8 @@
                     <forkCount>3</forkCount>
                     <reuseForks>true</reuseForks>
                     <suiteXmlFiles>
-                    <suiteXmlFile>src/main/resources/testrunners/testng_regression_selenoid.xml</suiteXmlFile>-->
-<!--                    <suiteXmlFile>${suiteXmlFile}</suiteXmlFile>-->
+<!--                    <suiteXmlFile>src/main/resources/testrunners/testng_regression_selenoid.xml</suiteXmlFile>-->
+                    <suiteXmlFile>${suiteXmlFile}</suiteXmlFile>
                     </suiteXmlFiles>
                     <argLine>
                         -javaagent:"${settings.localRepository}/org/aspectj/aspectjweaver/${aspectj.version}/aspectjweaver-${aspectj.version}.jar"
