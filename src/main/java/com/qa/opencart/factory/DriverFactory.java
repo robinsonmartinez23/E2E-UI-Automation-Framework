@@ -129,8 +129,8 @@ public class DriverFactory {
          */
 
         /*
-          mvm clean install -Denv="qa" -> Here we create pass the variable env with value "qa"
-          mvm clean install -> Here we don't specify the environment
+          mvn clean install -Denv="qa" -> Here we create pass the variable env with value "qa"
+          mvn clean install -> Here we don't specify the environment
          */
 
         //mvn clean install -Denv="qa"
